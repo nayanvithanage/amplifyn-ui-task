@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dijkstra's Algorithm Calculator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/layer-3.css">
+</head>
+<body>
+  <div class="header">
+    <h1>Dijkstra’s Algorithm Calculator</h1>
+    <p>Discovering Optimal Routes Through Nodes Using Dijkstra's Method</p>
+  </div>
+  <div class="main-container">
+    <div class="form-section">
+      <h2>Select Path</h2>
+      <div class="form-group">
+        <label for="fromNode">From Node</label>
+        <select id="fromNode">
+          <option value="">Select</option>
+          <option value="A">A</option>
+          <option value="B">B</option>
+          <option value="C">C</option>
+          <option value="D">D</option>
+          <option value="E">E</option>
+          <option value="F">F</option>
+          <option value="G">G</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="toNode">To Node</label>
+        <select id="toNode">
+          <option value="">Select</option>
+          <option value="G">G</option>
+          <option value="A">A</option>
+          <option value="B">B</option>
+          <option value="C">C</option>
+          <option value="D">D</option>
+          <option value="E">E</option>
+          <option value="F">F</option>
+        </select>
+      </div>
+      <div class="button-row">
+        <button class="btn btn-clear" onclick="clearForm()">Clear</button>
+        <button class="btn btn-calc" onclick="calculatePath()">
+          Calculate
+          <span class="btn-icon"><img src="img/vector.png" alt="Illustration"></span>
+        </button>
+      </div>
+    </div>
+    <div class="result-section">
+      <h2>Result</h2>
+      <div class="result-box" id="resultBox">
+        <!-- Result will appear here -->
+      </div>
+    </div>
+  </div>
+<script src="js/layer-3.js"></script>
+</body>
+</html>

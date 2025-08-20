@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  font-family: 'Montserrat', Arial, sans-serif;
+  background: #eaf6ff;
+}
+.header {
+  background: #1761a0;
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px 30px 20px;
+  border-bottom: 3px solid #b3e0ff;
+}
+.header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.header p {
+  margin: 10px 0 0 0;
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+.container {
+  background: #fff;
+  max-width: 600px;
+  margin: -60px auto 0 auto;
+  box-shadow: 0 8px 24px rgba(23, 97, 160, 0.12);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  padding: 40px 30px;
+  position: relative;
+  z-index: 2;
+}
+.form-section {
+  flex: 1;
+}
+.form-section h2 {
+  color: #1761a0;
+  font-size: 1.3rem;
+  margin-bottom: 18px;
+  font-weight: 700;
+}
+.form-group {
+  margin-bottom: 18px;
+}
+.form-group label {
+  display: block;
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+.form-group select {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #b3e0ff;
+  border-radius: 5px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.form-group select:focus {
+  border-color: #1761a0;
+}
+.form-group select:invalid {
+color: #b0b0b0;
+font-weight: 500;
+font-size: 1.05rem;
+}
+.button-row {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+}
+.btn {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn-clear {
+  background: #fff;
+  color: #d97a3a;
+  border: 2px solid #d97a3a;
+}
+.btn-clear:hover {
+  background: #ffe5d0;
+}
+.btn-calc {
+  background: #d97a3a;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.btn-calc:hover {
+  background: #b85e1d;
+}
+.btn-icon {
+display: flex;
+align-items: center;
+}
+.illustration {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.illustration img {
+  width: 160px;
+  height: auto;
+  user-select: none;
+}
+@media (max-width: 700px) {
+  .container {
+    flex-direction: column;
+    padding: 30px 10px;
+  }
+  .illustration {
+    margin-top: 20px;
+  }
+}
